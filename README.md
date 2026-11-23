@@ -14,7 +14,7 @@ Software · Data · KI · Quality Engineer — Jena, Deutschland 🇩🇪
 - 🏆 **B.Sc. Wirtschaftsingenieurwesen** (E-Commerce) @ EAH Jena *(2024, Note: Gut)*
 - 💼 Ex-Werkstudent @ **Neue Technologie AG** · **JENOPTIK AG** · **Siemens Energy**
 - 🌍 Sprachen / Languages: 🇮🇩 Bahasa (C2) · 🇩🇪 Deutsch (C1) · 🇬🇧 English (C1)
-- 🌐 Portfolio: [razanmdr.framer.website](https://razanmdr.framer.website)
+- 🌐 Portfolio: [razanmdr.github.io](https://razanmdr.github.io)
 ---
  
 ### 🛠️ Technologien | Tech Stack
@@ -105,7 +105,7 @@ Software · Data · KI · Quality Engineer — Jena, Deutschland 🇩🇪
 |---|---|---|
 | [Data Analyst Portfolio](https://github.com/razanmdr/Data-Analyst) | 10+ EDA projects: Nobel Prize, FIFA 21, Netflix, A/B Testing, House Prices & more | Python · Pandas · Matplotlib |
  
-> 💡 Zusätzlich: **Echtzeit-Liefermonitor** bei JENOPTIK AG (SAP HANA · CDS-Views · SAP Analytics Cloud) — siehe [Portfolio](https://razanmdr.framer.website)
+> 💡 Zusätzlich: **Echtzeit-Liefermonitor** bei JENOPTIK AG (SAP HANA · CDS-Views · SAP Analytics Cloud) — siehe [Portfolio](https://razanmdr.github.io)
  
 ---
  
@@ -125,7 +125,7 @@ Software · Data · KI · Quality Engineer — Jena, Deutschland 🇩🇪
  
 ### 📫 Kontakt | Contact
  
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=framer&logoColor=white)](https://razanmdr.framer.website)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=framer&logoColor=white)](https://razanmdr.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/razanmdr)
 [![E-Mail](https://img.shields.io/badge/E--Mail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:darry.razan@gmail.com)
 [![Xing](https://img.shields.io/badge/Xing-006567?style=flat&logo=xing&logoColor=white)](https://www.xing.com/profile/MochammadDary_Razan)
