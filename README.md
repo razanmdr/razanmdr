@@ -10,8 +10,8 @@ Software · Data · KI · Quality Engineer — Jena, Deutschland 🇩🇪
 |---|---|
 | Ingenieur an der Schnittstelle von Daten und Qualität. Entwickle Systeme zur Validierung, Überwachung und Analyse von Daten — von automatisierten Testpipelines bis hin zu BI-Reporting-Workflows. | Engineer at the intersection of data and quality — building systems that validate, monitor, and make sense of data. From automated test pipelines to BI reporting workflows. |
  
-- 🎓 **M.Sc. E-Commerce** @ Ernst-Abbe-Hochschule Jena *(laufend / ongoing)*
-- 🏆 **B.Sc. Wirtschaftsingenieurwesen** (E-Commerce) @ EAH Jena *(2024, Note: Gut)*
+- 🎓 **M.Sc. E-Commerce, Schwerpunkt Data/AI** @ Ernst-Abbe-Hochschule Jena *(Abschluss 03/2027)*
+- 🏆 **B.Sc. Business Engineering** (E-Commerce) @ EAH Jena *(2024, Note: Gut)*
 - 💼 Ex-Werkstudent @ **Neue Technologie AG** · **JENOPTIK AG** · **Siemens Energy**
 - 🌍 Sprachen / Languages: 🇮🇩 Bahasa (C2) · 🇩🇪 Deutsch (C1) · 🇬🇧 English (C1)
 - 🌐 Portfolio: [razanmdr.github.io](https://razanmdr.github.io)
@@ -37,6 +37,14 @@ Software · Data · KI · Quality Engineer — Jena, Deutschland 🇩🇪
 ![NLTK](https://img.shields.io/badge/NLTK-3776AB?style=flat&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+
+**KI & Backend | AI & Backend**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
+![pgvector](https://img.shields.io/badge/PostgreSQL%20%2B%20pgvector-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
  
 **Test Automation & DevOps**
  
@@ -44,6 +52,8 @@ Software · Data · KI · Quality Engineer — Jena, Deutschland 🇩🇪
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat&logo=cypress&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat&logo=azuredevops&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
  
 ---
@@ -52,10 +62,11 @@ Software · Data · KI · Quality Engineer — Jena, Deutschland 🇩🇪
  
 | Zeitraum | Unternehmen | Position |
 |---|---|---|
-| 12.2024 – 01.2026 | **Neue Technologie AG** | Software-Qualitätssicherungsingenieur *(Werkstudent)* |
-| 06.2024 – 09.2024 | **JENOPTIK AG** | Business Intelligence *(Bachelorand)* |
-| 10.2023 – 05.2024 | **JENOPTIK AG** | SCM Logistics & Processes *(Werkstudent)* |
-| 05.2022 – 10.2023 | **Siemens Energy** | IT-Projektmanagement (Einführung & Entwicklung) *(Werkstudent)* |
+| 02.2026 – heute | **Selbstständig** | Softwareentwickler *(freiberuflich)* |
+| 01.2025 – 12.2025 | **NT Neue Technologie AG** | Softwaretesting, Schwerpunkt Testautomatisierung *(Werkstudent)* |
+| 06.2024 – 09.2024 | **JENOPTIK** | Data Science *(Werkstudent, Bachelorarbeit)* |
+| 10.2023 – 05.2024 | **JENOPTIK** | Software- & Anwendungstest *(Werkstudent)* |
+| 07.2022 – 09.2023 | **Siemens Energy** | Softwareentwicklung & Quality Assurance *(Werkstudent)* |
 | 04.2021 – 10.2021 | **PT. Halotec Indonesia** | Softwareentwickler (Forschung und Entwicklung) *(Praktikant / Intern)* |
  
 ---
@@ -87,6 +98,7 @@ Software · Data · KI · Quality Engineer — Jena, Deutschland 🇩🇪
  
 | Projekt | Beschreibung | Stack |
 |---|---|---|
+| [Knowledge Assistant — interner RAG-Chatbot](https://github.com/razanmdr/knowledge-assistant) ⭐ | Self-hosted chatbot over internal documents (PDF/MD/TXT), DE/EN, answers with sources; 33 automated tests in CI | FastAPI · React · Ollama · pgvector · Docker · Playwright |
 | [ShopBot — AI Shopping Assistant](https://github.com/razanmdr/AI_Proj/tree/main/AI-Assisted%20Shopping%20Research) | Conversational AI shopping assistant with product search & analytics dashboard | Streamlit · Gemini API · UCI Retail Dataset |
 | [FinanceBot — Finance RAG](https://github.com/razanmdr/AI_Proj/tree/main/finance-rag) | RAG system for querying financial documents (PDF/CSV/Excel) | ChromaDB · PyMuPDF · Gemini API |
  
@@ -125,7 +137,7 @@ Software · Data · KI · Quality Engineer — Jena, Deutschland 🇩🇪
  
 ### 📫 Kontakt | Contact
  
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=framer&logoColor=white)](https://razanmdr.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=githubpages&logoColor=white)](https://razanmdr.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/razanmdr)
 [![E-Mail](https://img.shields.io/badge/E--Mail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:darry.razan@gmail.com)
 [![Xing](https://img.shields.io/badge/Xing-006567?style=flat&logo=xing&logoColor=white)](https://www.xing.com/profile/MochammadDary_Razan)
